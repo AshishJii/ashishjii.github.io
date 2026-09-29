@@ -79,19 +79,14 @@ export function renderExperience(data, container) {
   const { work, volunteer } = data;
   
   // 1. Professional Experience (Full-time & Internships)
-  // rtCamp (Full-time), Infosys & Strinity (Internships)
-  const profWork = work.filter(w => w.name !== 'Freelance');
+  const profWork = work.filter(w => w.type !== 'freelance');
   
   const profHTML = profWork.map((job, i) => {
-    let type = 'fulltime';
-    if (job.position.toLowerCase().includes('intern') || job.name === 'Infosys' || job.name === 'Strinity Automation') {
-      type = 'internship';
-    }
-    return buildTimelineItem(job, type);
+    return buildTimelineItem(job, job.type || 'fulltime');
   }).join('');
 
   // 2. Freelance & Volunteering
-  const freelanceWork = work.filter(w => w.name === 'Freelance');
+  const freelanceWork = work.filter(w => w.type === 'freelance');
   const allVol = [...freelanceWork.map(w => ({...w, _type: 'freelance'})), ...volunteer.map(v => ({...v, _type: 'volunteer'}))];
   
   const volHTML = allVol.map((item) => {

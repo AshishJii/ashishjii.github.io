@@ -10,12 +10,7 @@ const SOCIAL_ICONS = {
   Blog: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`
 };
 
-const CREDIBILITY_PILLS = [
-  { label: 'ICPC Regionalist #204', color: 'cyan' },
-  { label: 'GATE 2026 AIR 3536', color: 'emerald' },
-  { label: 'Adobe Top 100 Finalist', color: 'violet' },
-  { label: 'NPTEL Discipline Star', color: 'amber' },
-];
+const PILL_COLORS = ['cyan', 'emerald', 'violet', 'amber'];
 
 export function renderHero(data, container) {
   const { basics } = data;
@@ -25,11 +20,14 @@ export function renderHero(data, container) {
   const blogProfile = basics.profiles.find(p => p.network === 'Blog');
   const blogUrl = blogProfile ? blogProfile.url : '#';
 
-  const pillsHTML = CREDIBILITY_PILLS.map(p => `
-    <span class="hero-pill ${p.color}">
-      ${p.label}
+  const tags = basics.tags || [];
+  const pillsHTML = tags.map((tag, i) => {
+    const color = PILL_COLORS[i % PILL_COLORS.length];
+    return `
+    <span class="hero-pill ${color}">
+      ${tag}
     </span>
-  `).join('');
+  `}).join('');
 
   const socialsHTML = socials.map(p => `
     <a href="${p.url}" target="_blank" rel="noopener" class="hero-social-link" aria-label="${p.network}">
@@ -91,7 +89,7 @@ export function renderHero(data, container) {
             </h1>
 
             <p class="hero-role opacity-0 animate-fade-in-up animation-delay-200">
-              &gt; ${basics.label} &amp; Cloud-Native AI Engineer
+              &gt; ${basics.label}
             </p>
 
             <p class="hero-summary opacity-0 animate-fade-in-up animation-delay-300">
@@ -124,7 +122,7 @@ export function renderHero(data, container) {
               <img src="./images/main/img_pfp.png" alt="Ashish Verma" loading="eager" />
             </div>
             <div class="hero-avatar-badge">
-              Software Engineer @ rtCamp
+              ${data.work && data.work.length > 0 ? `${data.work[0].position} @ ${data.work[0].name || data.work[0].organization}` : ''}
             </div>
           </div>
 

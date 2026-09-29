@@ -2,7 +2,13 @@
     "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
     "basics": {
         "name": "Ashish Verma",
-        "label": "Software Engineer",
+        "label": "Software Engineer & Cloud-Native AI Engineer",
+        "tags": [
+            "ICPC Regionalist #204",
+            "GATE 2026 AIR 3536",
+            "Adobe Top 100 Finalist",
+            "NPTEL Discipline Star"
+        ],
         "image": "",
         "email": "ashishverma208004@gmail.com",
         "phone": "+91-6394909077",
@@ -55,6 +61,7 @@
         {
             "name": "rtCamp",
             "position": "Software Engineer",
+            "type": "fulltime",
             "startDate": "2026-01",
             "endDate": "",
             "highlights": [
@@ -67,6 +74,7 @@
         {
             "name": "Infosys",
             "position": "Java Developer",
+            "type": "internship",
             "startDate": "2024-10",
             "endDate": "2024-12",
             "highlights": [
@@ -79,6 +87,7 @@
         {
             "name": "Freelance",
             "position": "Freelance Web Developer",
+            "type": "freelance",
             "startDate": "",
             "endDate": "",
             "highlights": [
@@ -90,6 +99,7 @@
         {
             "name": "Strinity Automation",
             "position": "Backend Developer",
+            "type": "internship",
             "location": "Kanpur, Uttar Pradesh, India",
             "startDate": "2024-01",
             "endDate": "2024-07",
@@ -494,6 +504,15 @@
             "description": "AI-powered PDF insight and podcast generator",
             "github": "https://github.com/AshishJii/IntelliPDF",
             "image": "https://githubcard.com/ashishjii/IntelliPDF.svg",
+            "keywords": [
+                "Python",
+                "BERT",
+                "LangGraph",
+                "Gemini API",
+                "Azure TTS",
+                "Docker",
+                "Vector DB"
+            ],
             "highlights": [
                 "Built a semantic search pipeline over bulk PDF uploads using BERT embeddings and a vector database, integrating Gemini for insight extraction and Azure TTS for podcast generation.",
                 "Deployed the full stack in a single Docker container, cutting setup time by ~70% and ensuring dev-to-prod parity.",
@@ -505,6 +524,14 @@
             "description": "Smart job portal with seamless applications and admin management",
             "github": "https://github.com/AshishJii/JobHunter",
             "image": "https://githubcard.com/ashishjii/JobHunter.svg",
+            "keywords": [
+                "Spring Boot",
+                "Hibernate",
+                "MySQL",
+                "React",
+                "JWT",
+                "RBAC"
+            ],
             "highlights": [
                 "Architected a full-stack job portal using Spring Boot, Hibernate, MySQL, and React, supporting 500+ concurrent users with real-time job search and application submission.",
                 "Engineered a secure authentication system using JWT and RBAC, enabling tiered access and role-specific permissions while managing 1,000+ recruitment assets efficiently."
@@ -515,6 +542,13 @@
             "description": "Effortless event management with secure ticketing and automation",
             "github": "https://github.com/AshishJii/EventEasy",
             "image": "https://githubcard.com/ashishjii/EventEasy.svg",
+            "keywords": [
+                "React Native",
+                "Node.js",
+                "JWT",
+                "QR Codes",
+                "CSV"
+            ],
             "highlights": [
                 "Built a cross-platform React Native app for registration, ticketing, and check-in for 500+ attendees, with QR tickets secured via cryptographic JWTs for forgery-proof authentication.",
                 "Integrated CSV-based bulk registration for 1,000+ participants, eliminating manual data entry overhead."
@@ -525,6 +559,10 @@
             "description": "Dynamic web platform for PSIT Startup and Incubation Foundation",
             "github": "https://github.com/AshishJii/PSIT_SIF",
             "image": "https://githubcard.com/ashishjii/PSIT_SIF.svg",
+            "keywords": [
+                "React",
+                "Vite"
+            ],
             "highlights": [
                 "Developed a central web hub using React and Vite for entrepreneurs, features dynamic sections for events, facilities, workshops, and support.",
                 "Engineered interactive showcases for incubated startups and partner organizations to highlight startup achievements and foundation resources."
@@ -535,6 +573,12 @@
             "description": "Lightweight widget app for one-click access to PSIT ERP data.",
             "github": "https://github.com/AshishJii/ErpSnap",
             "image": "https://githubcard.com/ashishjii/erpsnap.svg",
+            "keywords": [
+                "Python",
+                "REST APIs",
+                "Web Scraping",
+                "Selenium"
+            ],
             "highlights": [
                 "Built a lightweight Python widget application that fetches the latest PSIT ERP information through API calls, giving users one-click access to updates without opening the full portal.",
                 "Designed it for background operation with real-time updates, smooth login handling, Windows auto-start, minimal dependencies, and a user-friendly experience."
@@ -546,6 +590,12 @@
             "github": "https://github.com/AshishJii/BreakOut",
             "url": "https://ashishjii.github.io/BreakOut",
             "image": "https://githubcard.com/ashishjii/BreakOut.svg",
+            "keywords": [
+                "HTML Canvas",
+                "JavaScript",
+                "Firebase",
+                "OOP"
+            ],
             "highlights": [
                 "Integrated Firebase for anonymous authentication and real-time score tracking.",
                 "Applied Object-Oriented Programming (OOP) for a modular and maintainable codebase.",
@@ -557,10 +607,15 @@
             "description": "An application-based face recognition system that identifies students and presents their complete data.",
             "github": "https://github.com/AshishJii/PhotoInsight",
             "image": "https://githubcard.com/ashishjii/PhotoInsight.svg",
+            "keywords": [
+                "Python",
+                "Vector Embeddings",
+                "Restful APIs",
+                "Bootstrap"
+            ],
             "highlights": [
                 "Developed an app that identifies students from photos and displays their personal details.",
-                "Retrieves results from university website, presents them, and includes a mechanism for forwarding reCAPTCHA challenges to users for solving.",
-                "Technology Used: Python, Restful APIs, Bootstrap"
+                "Retrieves results from university website, presents them, and includes a mechanism for forwarding reCAPTCHA challenges to users for solving."
             ]
         },
         {
@@ -568,10 +623,17 @@
             "description": "A web based application for students to request and teachers to process attendance corrections.",
             "github": "https://github.com/AshishJii/attendance-portal",
             "image": "https://githubcard.com/ashishjii/attendance-portal.svg",
+            "keywords": [
+                "Node.js",
+                "Expressjs",
+                "MongoDB",
+                "HTML",
+                "CSS",
+                "Javascript"
+            ],
             "highlights": [
                 "Created web app using Node.js and MongoDB to eliminate manual processing.",
-                "Implemented intuitive UI design for students and administrators, for efficient submission and resolution of requests.",
-                "Technology Used: Node.js, Expressjs, MongoDB, HTML, CSS, Javascript"
+                "Implemented intuitive UI design for students and administrators, for efficient submission and resolution of requests."
             ]
         }
     ]

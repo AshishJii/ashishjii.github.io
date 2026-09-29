@@ -45,37 +45,11 @@ function issuerTag(issuer) {
  * Visual config per project name (accent, tech stack).
  * Projects without an entry fall back to a generated default.
  */
-const PROJECT_CONFIG = {
-  'IntelliPDF': {
-    accent:     'cyan',
-    stack:      ['Python', 'BERT', 'LangGraph', 'Gemini API', 'Azure TTS', 'Docker', 'Vector DB'],
-  },
-  'JobHunter': {
-    accent: 'emerald',
-    stack:  ['Spring Boot', 'Hibernate', 'MySQL', 'React', 'JWT', 'RBAC'],
-  },
-  'EventEasy': {
-    accent: 'violet',
-    stack:  ['React Native', 'Node.js', 'JWT', 'QR Codes', 'CSV'],
-  },
-  'ErpSnap': {
-    accent: 'amber',
-    stack:  ['Python', 'REST APIs', 'Windows', 'Auto-start'],
-  },
-  'BreakOut': {
-    accent: 'cyan',
-    stack:  ['HTML Canvas', 'JavaScript', 'Firebase', 'OOP'],
-  },
-};
 
 const DEFAULT_ACCENTS = ['cyan', 'emerald', 'violet', 'amber'];
 
 function projectConfigFor(project, i) {
-  if (PROJECT_CONFIG[project.name]) return PROJECT_CONFIG[project.name];
-  const techLine = (project.highlights || []).find(h => h.startsWith('Technology Used'));
-  const stack = techLine
-    ? techLine.replace(/^Technology Used:\s*/, '').split(',').map(s => s.trim()).filter(Boolean)
-    : [];
+  const stack = project.keywords || [];
   const idx = i % DEFAULT_ACCENTS.length;
   return { accent: DEFAULT_ACCENTS[idx], stack };
 }
