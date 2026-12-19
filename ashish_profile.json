@@ -142,19 +142,20 @@
     ],
     "achievements": [
         {
+            "title": "Core Contributor – WordPress 7.2 Release",
+            "date": "2026-12",
+            "awarder": "WordPress.org",
+            "summary": "Officially recognized among the contributors to a major open-source software release, bringing together 800+ contributors from 71 countries.",
+            "url": "https://wordpress.org/download/releases/7-2/#:~:text=Ashish%20Verma",
+            "image": "/images/achv/wordpress_banner.webp"
+        },
+        {
             "title": "NPTEL Discipline Star",
             "date": "2025-12",
             "awarder": "NPTEL",
             "summary": "Top-percentile performer across 8 courses in Computer Science and Engineering.",
             "url": "https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/NPTEL_Stars/NPTEL_DISCIPLINE_STARS/NPTELSS2250105012.jpg",
             "image": "/images/achv/nptel.webp"
-        },
-        {
-            "title": "GATE 2026 - Rank 3536",
-            "date": "2026",
-            "awarder": "Graduate Aptitude Test in Engineering",
-            "summary": "Secured All India Rank 3536 in GATE 2026.",
-            "image": "/images/achv/gate.webp"
         },
         {
             "title": "300+ Active Users, ErpSense Chrome Extension",
@@ -172,7 +173,13 @@
             "url": "https://erp.psit.ac.in/Document/Verify/PSITKNP1802262A",
             "image": "/images/achv/PSIT3yrhack.webp"
         },
-
+        {
+            "title": "GATE 2026 - Rank 3536",
+            "date": "2026",
+            "awarder": "Graduate Aptitude Test in Engineering",
+            "summary": "Secured All India Rank 3536 in GATE 2026.",
+            "image": "/images/achv/gate.webp"
+        },
         {
             "title": "ICPC Regionalist 2026 - Rank 204",
             "date": "2026",
